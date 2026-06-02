@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "jeY4hTaZJyvdc+6ZSKg/yopgvCFCXX0W1yYSAwOqrbM=",
+  "Source": "ReviroBackend.Api",
+  "BasePath": "_content/ReviroBackend.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

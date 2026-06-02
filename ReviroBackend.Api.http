@@ -1,0 +1,6 @@
+@ReviroBackend.Api_HostAddress = http://localhost:5225
+
+GET {{ReviroBackend.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
